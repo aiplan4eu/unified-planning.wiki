@@ -42,6 +42,7 @@ The first item in our taxonomy concerns the characterization of the planning pro
       * **Qualitative** (i.e. controllability)
       * **Quantitative** (i.e. probabilities)
   * **Observability**
+    This only makes sens when some kind of non-determinism is considered in the problem
     * **None**
     * **Full**
     * **Partial**
@@ -85,6 +86,8 @@ Third item are operations modes, that are ways in which the user can interact wi
     Given a plan that was generated under some assumption, try to repair it when some assumption is broken
   * **Plan Validation**
     Given a problem and a plan, check if the plan is valid for the given problem (for a certain notion of validity e.g. strong validity)
+  * **Plan Recognition**
+    Given some observations, understand which is the plan followed by an agent
 
 Methods are algorithms/frameworks used to implement the planner/solver
 * **Methods**
