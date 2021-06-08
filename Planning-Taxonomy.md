@@ -6,7 +6,7 @@ https://www.din.de/en/innovation-and-research/artificial-intelligence (from the 
 
 The first item in our taxonomy concerns the characterization of the planning problem characteristics, these define the features used in the description of the planning task.
 * **Planning Problem Characterization**
-  * **Pure Scheduling** (i.e. no actions to be decides, just sequencing/time assignment)
+  * **Pure Scheduling** (i.e. no actions to be decided, just sequencing/time assignment)
     * No
     * Yes
   * **Presence of Time**
