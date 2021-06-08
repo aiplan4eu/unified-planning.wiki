@@ -1,7 +1,14 @@
 This page presents a taxonomy of planning-related concepts that will be considered for the development of the UPF and to classify techniques and resources produced by the project.
 
+(Comment from A. Saffiotti: It may be useful to discuss the link of our work with the many emerging taxonomies and ontologies produced by the EC or by the member states in their attempts to define AI strategies.  For example:
+https://publications.jrc.ec.europa.eu/repository/handle/JRC118163 (from the EC JRC, very simple taxonomy on p.11 and link with many keywords on p.16)
+https://www.din.de/en/innovation-and-research/artificial-intelligence (from the German government, taxonomy on p.42))
+
 The first item in our taxonomy concerns the characterization of the planning problem characteristics, these define the features used in the description of the planning task.
 * **Planning Problem Characterization**
+  * **Pure Scheduling** (i.e. no actions to be decides, just sequencing/time assignment)
+    * No
+    * Yes
   * **Presence of Time**
     * **No**
     * **Discrete**
@@ -25,6 +32,15 @@ The first item in our taxonomy concerns the characterization of the planning pro
   * **Agents**
     * **Single**
     * **Multiple**
+      * **Configuration**
+        * **Centralized**
+        * **Distributed**
+      * **Agent relationship**
+        * **Cooperative**
+        * **Competitive**
+      * **Privacy Preserving**
+        * **Yes**
+        * **No**
   * **Discrete non-determinism**
     * **No**
     * **Initial-state only**
@@ -71,6 +87,7 @@ The second item concerns solutions, i.e what the planner/solver generates as out
   * **Policy**
   * **Validation error trace**
     If the validation of a plan is failed, the validator returns an execution allowed by the plan that violates some constraint or never reaches the goals
+  * **Generalized Plan**
 
 Third item are operations modes, that are ways in which the user can interact with the planner/solver
 * **Operation Modes**
@@ -88,6 +105,8 @@ Third item are operations modes, that are ways in which the user can interact wi
     Given a problem and a plan, check if the plan is valid for the given problem (for a certain notion of validity e.g. strong validity)
   * **Plan Recognition**
     Given some observations, understand which is the plan followed by an agent
+  * **Generalized Planning**
+    Given a set of planning problems find a policy/strategy that works for all of them
 
 Methods are algorithms/frameworks used to implement the planner/solver
 * **Methods**
