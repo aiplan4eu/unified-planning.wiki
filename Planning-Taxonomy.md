@@ -78,8 +78,8 @@ Third item are operations modes, that are ways in which the user can interact wi
     Given a planning problem, find a solution and return it
   * **Single action decision** (e.g. MCTS)
     Only predict the next action to execute
-  * **Online/Incremental/Replanning**
-    Resume/repair search after some feedback from execution
+  * **Online/Incremental**
+    Resume search after some feedback from execution (i.e. re-plan given some changes in the initial state and/or in the problem formulation)
   * **Mixed initiative**
     Solve the planning problem in interaction with a human
   * **Plan Repair**
@@ -96,11 +96,12 @@ Methods are algorithms/frameworks used to implement the planner/solver
   * **MCTS**
   * **Local search**
   * **Symbolic search**
-  * **Reinforcement Learning**
+  * **Reinforcement Learning** (This has a [taxonomy](https://spinningup.openai.com/en/latest/spinningup/rl_intro2.html#a-taxonomy-of-rl-algorithms) of its own)
   * **Plan-space planning**
   * **Analytical**
   * **Case-based planning**
   * **Reductions**
+  * **Width-based planning**
 
 Use-cases in which the planner solver has been employed
 * **Use-Cases**
